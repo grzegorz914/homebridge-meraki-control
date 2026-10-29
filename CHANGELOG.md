@@ -11,6 +11,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - For plugin >= v1.6.0 use Homebridge UI >= v5.13.0
 - After update to v1.0.0 and above all automations and scenes will not work and the accessory must be added to the HomeKit again
 
+## [1.7.1] - (29.10.2026)
+
+### Changes
+
+- fixed: security, updated the locked versions of axios, follow-redirects and form-data to fix the vulnerabilities reported by Dependabot, the minimum version of axios is now 1.20.0
+
 ## [1.7.0] - (11.05.2026)
 
 ## Changes
