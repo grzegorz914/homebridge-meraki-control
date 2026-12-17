@@ -11,6 +11,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - For plugin >= v1.6.0 use Homebridge UI >= v5.13.0
 - After update to v1.0.0 and above all automations and scenes will not work and the accessory must be added to the HomeKit again
 
+## [1.7.2] - (17.12.2026)
+
+### Changes
+
+- Node.js 22.12 or newer is required, Node.js 20 is no longer supported
+- dependencies updated to the latest versions
+
 ## [1.7.1] - (29.10.2026)
 
 ### Changes
